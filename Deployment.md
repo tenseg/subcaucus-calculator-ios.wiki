@@ -9,6 +9,7 @@ These are the steps Tenseg goes through when deploying a new release of the SubC
 1. Make a versioned tag
 1. Push commit and tag to all remotes
 1. Archive the app (must be set to build for `Generic iOS Device` for this option to be enabled)
+1. Test the archived app on devices via ad-hoc distribution
 1. Add new version in App Store Connect
 1. Submit the app to App Store Connect from Xcode
 1. Finalize update submission on App Store Connect
